@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<!-- saved from url=(0145)file:///C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/index.html -->
+<html lang="en-US"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <!-- Created using Storyline 3 - http://www.articulate.com  -->
+  <!-- version: 3.20.30234.0 -->
+  <title>MEDIA INTERAKTIF NEW1</title>
+  <meta http-equiv="x-ua-compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,shrink-to-fit=no,minimal-ui">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <style>
+    html, body { height: 100%; padding: 0; margin: 0 }
+    #app { height: 100%; width: 100%; }
+  </style>
+
+  <script>
+    window.DS = {};
+    window.globals = {
+      DATA_PATH_BASE: '',
+      HAS_FRAME: true,
+      HAS_SLIDE: true,
+
+      lmsPresent: false,
+      tinCanPresent: false,
+      cmi5Present: false,
+      aoSupport: false,
+      scale: 'noscale',
+      captureRc: false,
+      browserSize: 'optimal',
+      bgColor: '#FFFFFF',
+      features: '',
+      themeName: 'classic',
+      preloaderColor: '#FFFFFF',
+      suppressAnalytics: false,
+      productChannel: 'perpetual',
+      publishSource: 'storyline',
+      aid: '',
+      cid: '09c33cbd-b44e-4862-a1a2-c3713e8110e6',
+      playerVersion: '3.20.30234.0',
+      publishTimestamp: '2026-06-13T12:58:47.3342101Z',
+      maxIosVideoElements: 10,
+      connectionSettings: { },
+
+      
+      parseParams: function(qs) {
+        if (window.globals.parsedParams != null) {
+          return window.globals.parsedParams;
+        }
+        qs = (qs || window.location.search.substr(1)).split('+').join(' ');
+        var params = {},
+            tokens,
+            re = /[?&]?([^=]+)=([^&]*)/g;
+
+        while (tokens = re.exec(qs)) {
+          params[decodeURIComponent(tokens[1]).trim()] =
+            decodeURIComponent(tokens[2]).trim();
+        }
+        window.globals.parsedParams = params;
+        return params;
+      }
+
+    };
+  </script>
+  <script>
+    var isIe11 = ('ActiveXObject' in window || window.MSBlobBuilder != null)
+      && window.msCrypto != null && !window.ActiveXObject;
+    if (isIe11) {
+      window.globals.unsupportedBrowser = true;
+      document.write(atob('PHN0eWxlPg0KICBAZm9udC1mYWNlIHsNCiAgICBmb250LWZhbWlseTogIk9wZW4gU2FucyBGdWxsIjsNCiAgICBmb250LXN0eWxlOiBub3JtYWw7DQogICAgZm9udC13ZWlnaHQ6IDQwMDsNCiAgICBzcmM6IHVybCgiLi9odG1sNS9saWIvc3R5bGVzaGVldHMvbW9iaWxlLWZvbnRzL29wZW4tc2Fucy1yZWd1bGFyLndvZmYiKSBmb3JtYXQoIndvZmYiKTsNCiAgfQ0KDQogICogew0KICAgIG1hcmdpbjogMDsNCiAgICBwYWRkaW5nOiAwOw0KICB9DQoNCiAgYm9keSwNCiAgaHRtbCB7DQogICAgYmFja2dyb3VuZDogYmxhY2s7DQogICAgY29sb3I6IHdoaXRlOw0KICAgIGZvbnQtZmFtaWx5OiAiT3BlbiBTYW5zIEZ1bGwiLCBzYW5zLXNlcmlmOw0KICAgIGZvbnQtc2l6ZTogMTZweDsNCiAgICBoZWlnaHQ6IDEwMCU7DQogICAgdGV4dC1hbGlnbjogY2VudGVyOw0KICAgIG92ZXJmbG93OiBoaWRkZW47DQogIH0NCg0KICAuc2xpZGUtbG9hZGVyIHsNCiAgICBkaXNwbGF5OiBub25lOw0KICB9DQoNCiAgLm1vYmlsZS1zdGFydC1jb3Vyc2UtdGl0bGUgew0KICAgIGZvbnQtc2l6ZTogMjlweDsNCiAgICBwYWRkaW5nLWJvdHRvbTogMzMuNzVweDsNCiAgICBwYWRkaW5nLXRvcDogMzMuNzVweDsNCiAgICB0ZXh0LXNoYWRvdzogNHB4IDRweCAyNXB4IHJnYigwLCAwLCAwLCAuMyk7DQogICAgY29sb3I6ICNlOGU4ZTg7DQogICAgei1pbmRleDogOTk5Ow0KICB9DQoNCiAgcCB7DQogICAgZm9udC1zaXplOiAxLjFlbTsNCiAgfQ0KDQogIHNwYW4gew0KICAgIGhlaWdodDogMTAwJTsNCiAgICB2ZXJ0aWNhbC1hbGlnbjogbWlkZGxlOw0KICAgIGRpc3BsYXk6IGlubGluZS1ibG9jazsNCiAgfQ0KDQogIC5jb250ZW50IHsNCiAgICBiYWNrZ3JvdW5kOiAjMDAwOw0KICAgIHRleHQtYWxpZ246IGxlZnQ7DQogICAgZm9udC1zaXplOiAxNXB4Ow0KICAgIGNvbG9yOiAjYWFhOw0KICAgIHdpZHRoOiA4MCU7DQogICAgbWF4LXdpZHRoOiA1MzVweDsNCiAgICB2ZXJ0aWNhbC1hbGlnbjogbWlkZGxlOw0KICAgIGRpc3BsYXk6IGlubGluZS1ibG9jazsNCiAgfQ0KDQogIC5idG4tY29udGFpbiB7DQogICAgcG9zaXRpb246IHJlbGF0aXZlOw0KICAgIG1hcmdpbi10b3A6IDNlbTsNCiAgICB0ZXh0LWFsaWduOiBjZW50ZXI7DQogIH0NCg0KICAuaWUxMS13YXJuIHAgYSB7DQogICAgY29sb3I6ICM1ZGIwZmYgIWltcG9ydGFudDsNCiAgICB0ZXh0LWRlY29yYXRpb246IHVuZGVybGluZSAhaW1wb3J0YW50Ow0KICB9DQoNCiAgYS5sZWFybiB7DQogICAgcG9zaXRpb246IHJlbGF0aXZlOw0KICAgIGZsb2F0OiBsZWZ0Ow0KICAgIG1hcmdpbi1yaWdodDogMmVtOw0KICAgIGRpc3BsYXk6IGlubGluZS1ibG9jazsNCiAgICBib3JkZXI6IDFweCBzb2xpZCB3aGl0ZTsNCiAgICBjb2xvcjogYmxhY2sgIWltcG9ydGFudDsNCiAgICB0ZXh0LWRlY29yYXRpb246IG5vbmU7DQogICAgcGFkZGluZzogLjVlbTsNCiAgICBwYWRkaW5nOiAxOHB4Ow0KICAgIHBhZGRpbmctbGVmdDogNTBweDsNCiAgICBwYWRkaW5nLXJpZ2h0OiAzMHB4Ow0KICAgIGJhY2tncm91bmQ6ICNmZmY7DQogICAgYm9yZGVyLXJhZGl1czogNDBweDsNCiAgICBjdXJzb3I6IHBvaW50ZXI7DQogIH0NCg0KICBhLmxlYXJuOmFmdGVyIHsNCiAgICBjb250ZW50OiAiIjsNCiAgICBwb3NpdGlvbjogYWJzb2x1dGU7DQogICAgcG9pbnRlci1ldmVudHM6IG5vbmU7DQogICAgbGVmdDogMjBweDsNCiAgICB0b3A6IDUwJTsNCiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoLTUwJSk7DQogICAgd2lkdGg6IDA7DQogICAgaGVpZ2h0OiAwOw0KICAgIGJvcmRlci1zdHlsZTogc29saWQ7DQogICAgYm9yZGVyLXdpZHRoOiA5cHggMCA5cHggMTVweDsNCiAgICBib3JkZXItY29sb3I6IHRyYW5zcGFyZW50IHRyYW5zcGFyZW50IHRyYW5zcGFyZW50ICM2ZTZlNmU7DQogICAgY2xlYXI6IGJvdGg7DQogIH0NCg0KICAuaWUxMS13YXJuIHsNCiAgICBwb3NpdGlvbjogZml4ZWQ7DQogICAgd2lkdGg6IDEwMCU7DQogICAgaGVpZ2h0OiAxMDAlOw0KICAgIGJhY2tncm91bmQ6IGJsYWNrOw0KICB9DQo8L3N0eWxlPg0KDQo8ZGl2IGNsYXNzPSJpZTExLXdhcm4iPg0KICA8c3Bhbj48L3NwYW4+DQogIDxkaXYgY2xhc3M9ImNvbnRlbnQiPg0KICAgIDxkaXYgY2xhc3M9Im1vYmlsZS1zdGFydC1jb3Vyc2UtdGl0bGUiPkVuZCBvZiBTdXBwb3J0IGZvciBJbnRlcm5ldCBFeHBsb3JlciAxMTwvZGl2Pg0KICAgIDxwPkZvbGxvd2luZyBNaWNyb3NvZnQncyBsZWFkLCB3ZSBlbmRlZCBzdXBwb3J0IGZvciBJbnRlcm5ldCBFeHBsb3JlciAxMSAoSUUxMSkuDQogICAgICBBcyBvZiBKdWx5IDIwMjIsIHlvdSBjYW4gbm8gbG9uZ2VyIHZpZXcgUmlzZSAzNjAsIFN0b3J5bGluZSAzNjAsIG9yIFN0dWRpbyAzNjANCiAgICAgIGNvdXJzZXMgaW4gSUUxMS4gVXNlIHRoZSBsYXRlc3QgdmVyc2lvbiBvZiBhIHN1cHBvcnRlZCBicm93c2VyIC0NCiAgICAgIDxhIGhyZWY9Imh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vY2hyb21lL2Rvd25sb2Fkcy8iIHRhcmdldD0iX2JsYW5rIj5Hb29nbGUgQ2hyb21lPC9hPiwNCiAgICAgIDxhIGhyZWY9Imh0dHBzOi8vd3d3Lm1pY3Jvc29mdC5jb20vZW4tdXMvZWRnZSIgdGFyZ2V0PSJfYmxhbmsiPk1pY3Jvc29mdCBFZGdlPC9hPiwNCiAgICAgIG9yDQogICAgICA8YSBocmVmPSJodHRwczovL3d3dy5tb3ppbGxhLm9yZy9lbi1VUy9maXJlZm94L25ldy8iIHRhcmdldD0iX2JsYW5rIj5Nb3ppbGxhIEZpcmVmb3g8L2E+Lg0KICAgIDwvcD4NCiAgICA8ZGl2IGNsYXNzPSJidG4tY29udGFpbiI+DQogICAgICA8YSBjbGFzcz0ibGVhcm4iIGhyZWY9Imh0dHBzOi8vYXJ0aWN1bGF0ZS5jb20vc3VwcG9ydC9hcnRpY2xlL0VuZC1vZi1TdXBwb3J0LWZvci1JbnRlcm5ldC1FeHBsb3Jlci0xMSINCiAgICAgICAgdGFyZ2V0PSJfYmxhbmsiPkxlYXJuIE1vcmU8L2E+DQogICAgPC9kaXY+DQogIDwvZGl2Pg0KPC9kaXY+DQo='));
+    }
+  </script>
+  
+  <script>window.THREE = { };</script>
+  
+<link type="text/css" href="./MEDIA INTERAKTIF ziha_files/desktop.min.css" rel="stylesheet" data-noprefix="true"><script src="./MEDIA INTERAKTIF ziha_files/frame.desktop.min.js"></script><script src="./MEDIA INTERAKTIF ziha_files/frame.js"></script><script src="./MEDIA INTERAKTIF ziha_files/slides.min.js"></script></head>
+<body style="background: #FFFFFF" class="cs-HTML theme-classic view-desktop is-landscape ff-on has-scrollbar no-reset timeline-paused" role="presentation">
+  <!-- 360 -->
+  <script>!function(){var e,i=/iPhone/i,o=/iPod/i,n=/iPad/i,t=/\biOS-universal(?:.+)Mac\b/i,r=/\bAndroid(?:.+)Mobile\b/i,a=/Android/i,d=/(?:SD4930UR|\bSilk(?:.+)Mobile\b)/i,p=/Silk/i,l=/Windows Phone/i,u=/\bWindows(?:.+)ARM\b/i,b=/BlackBerry/i,s=/BB10/i,c=/Opera Mini/i,f=/\b(CriOS|Chrome)(?:.+)Mobile/i,h=/Mobile(?:.+)Firefox\b/i,v=function(e){return void 0!==e&&"MacIntel"===e.platform&&"number"==typeof e.maxTouchPoints&&e.maxTouchPoints>1&&"undefined"==typeof MSStream};e=function(e){var m={userAgent:"",platform:"",maxTouchPoints:0};e||"undefined"==typeof navigator?"string"==typeof e?m.userAgent=e:e&&e.userAgent&&(m={userAgent:e.userAgent,platform:e.platform,maxTouchPoints:e.maxTouchPoints||0}):m={userAgent:navigator.userAgent,platform:navigator.platform,maxTouchPoints:navigator.maxTouchPoints||0};var g=m.userAgent,y=g.split("[FBAN");void 0!==y[1]&&(g=y[0]),void 0!==(y=g.split("Twitter"))[1]&&(g=y[0]);var A=function(e){return function(i){return i.test(e)}}(g),w={apple:{phone:A(i)&&!A(l),ipod:A(o),tablet:!A(i)&&(A(n)||v(m))&&!A(l),universal:A(t),device:(A(i)||A(o)||A(n)||A(t)||v(m))&&!A(l)},amazon:{phone:A(d),tablet:!A(d)&&A(p),device:A(d)||A(p)},android:{phone:!A(l)&&A(d)||!A(l)&&A(r),tablet:!A(l)&&!A(d)&&!A(r)&&(A(p)||A(a)),device:!A(l)&&(A(d)||A(p)||A(r)||A(a))||A(/\bokhttp\b/i)},windows:{phone:A(l),tablet:A(u),device:A(l)||A(u)},other:{blackberry:A(b),blackberry10:A(s),opera:A(c),firefox:A(h),chrome:A(f),device:A(b)||A(s)||A(c)||A(h)||A(f)},any:!1,phone:!1,tablet:!1};return w.any=w.apple.device||w.android.device||w.windows.device||w.other.device,w.phone=w.apple.phone||w.android.phone||w.windows.phone,w.tablet=w.apple.tablet||w.android.tablet||w.windows.tablet,w}(),"object"==typeof exports&&"undefined"!=typeof module?module.exports=e:"function"==typeof define&&define.amd?define((function(){return e})):this.isMobile=e}();
+    window.isMobile.apple.tablet = window.isMobile.apple.tablet ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    window.isMobile.apple.device = window.isMobile.apple.device || window.isMobile.apple.tablet;
+    window.isMobile.tablet = window.isMobile.tablet || window.isMobile.apple.tablet;
+    window.isMobile.any = window.isMobile.any || window.isMobile.apple.tablet;
+  </script>
+
+  <div id="focus-sink" tabindex="-1"></div>
+
+  <div id="preso" class="hide-slide-loader"><div id="lib" class="offscreen"><div><svg width="0" height="0" style="position:absolute;" focusable="false">
+      <defs>
+        <filter id="text-shadow" x="0%" y="0%" width="113%" height="113%">
+          <fegaussianblur stdDeviation="1 1" result="text-shadow"></fegaussianblur>
+          <feoffset dx="1.5" dy="1.5"></feoffset>
+        </filter>
+        <lineargradient id="timer-blue-grad" class="cs-duration">
+          <stop offset="0%" "=""></stop>
+          <stop offset="100%"></stop>
+        </lineargradient>
+        <lineargradient id="timer-yellow-grad" class="cs-elapsed">
+          <stop offset="0%"></stop>
+          <stop offset="100%"></stop>
+        </lineargradient>
+        <lineargradient id="drop-list-gradient" gradientTransform="rotate(90)">
+          <stop offset="0%"></stop>
+          <stop offset="100%"></stop>
+        </lineargradient>
+        <lineargradient id="dragdrop-gradient" gradientTransform="rotate(90)">
+          <stop offset="0%"></stop>
+          <stop offset="100%"></stop>
+        </lineargradient>
+        <lineargradient id="dragdrop-hover-gradient" gradientTransform="rotate(90)">
+          <stop offset="0%"></stop>
+          <stop offset="100%"></stop>
+        </lineargradient>
+        <lineargradient id="wordbank-droparea-stroke-gradient" gradientTransform="rotate(90)">
+          <stop offset="0%"></stop>
+          <stop offset="100%"></stop>
+        </lineargradient>
+        <filter id="dragdrop-inner-stroke">
+          <feflood flood-color="#fff" result="strokeColor"></feflood>
+          <femorphology operator="erode" radius="2" in="SourceAlpha" result="innerMorph"></femorphology>
+          <femorphology operator="erode" radius="1" in="SourceAlpha" result="outerMorph"></femorphology>
+          <fecomposite in="innerMorph" in2="outerMorph" operator="xor" result="morph"></fecomposite>
+          <fecomposite in="strokeColor" in2="morph" operator="in" result="innerStroke"></fecomposite>
+          <fecomposite in="innerStroke" in2="SourceGraphic" operator="over"></fecomposite>
+        </filter>
+      </defs>
+    </svg></div><div>
+    <svg width="0" height="0" style="position:absolute;" focusable="false">
+      <defs></defs>
+    </svg></div><div id="video-pen" class="offscreen" aria-hidden="true"></div><div><canvas width="1920" height="1080"></canvas></div><div id="presentation-canvas"></div><div id="zoomimage-container"></div><div id="mask-library"></div></div><div id="media-loader-container" class="media-loader-container"><svg width="1" focusable="false" height="1"><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/6GWPppuLrqb.png"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/66rbLNMQ3Fh.png"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/5enXO1Igg3t.png"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/5oGnMxRfsTo.png"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/6i5Ozfq0gyn.png"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/6PTUt9qAP0N.jpg"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/63MxjsDf4Ay.png"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/6VZXl3TJ5Og.png"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/5VW2ZiYGqbp.png"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/5eOOzkBnMIE.png"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/5shrPeyCgnQ.jpg"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/6pwUwtflIXU.jpg"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/5qI2j8LI0vb.jpg"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/5ticW0hoNKl.png"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/6giGJXHsn2W.jpg"></image><image xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/5zyZX2W6t6Y.jpg"></image></svg></div><div id="wrapper" class="cs-base cs-pxabnsnfns00001100101 fn-pxabnsnfns00001100101" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: 0px 0px; font-size: 100%; width: 2180px; height: 1198px; transform: translate(62px, 0px);"><div id="frame-overlay" style="z-index:999;"></div><div id="frame" class="cs-base cs-pxabnsnfns00001100101 fn-pxabnsnfns00001100101" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; width: 2180px; height: 1198px; transform: translate(0px, 0px);"><div id="slide" class="primary-slide" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: 0px 0px; width: 1920px; height: 1080px; transform: translate(249px, 57px);"><div id="slide-label" data-ref="label" aria-live="polite">slide: Untitled Slide</div><main class="slide-container" data-ref="container" aria-live="off" tabindex="-1" data-tabindex="-1"><div id="slide-window" data-reactid=".0"><div class="slide-window-slide-container cs-slide-container" data-reactid=".0.0"><div style="overflow: visible; transform: translate(0px, 0px); width: 1920px; height: 1080px;" class="slide-container" data-reactid=".0.0.1"><div class="slide-transition-container" style="width:1920px;height:1080px;overflow:hidden;" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz"><div class="slide cs-5tsMdVppChz" role="presentation" data-rollout-highest-node="true" style="z-index: 0; width: 1920px; height: 1080px; will-change: contents; transform: matrix(1, 0, 0, 1, 0, 0);" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0"><svg width="1920" height="1080" viewBox="0 0 1920 1080" focusable="false" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.1"><defs data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.1.0"><lineargradient id="pattern-fill-5tsMdVppChz" gradientTransform="rotate(90 0.5 0.5)" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.1.0.0"><stop offset="0%" stop-color="rgb(255,255,255)" stop-opacity="1" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.1.0.0.$0"></stop></lineargradient></defs><rect id="slide-bg-5tsMdVppChz" width="1920" height="1080" fill="url(#pattern-fill-5tsMdVppChz)" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.1.1"></rect></svg><div class="zoom-bg-container" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.2"></div><div class="acc-shadow-dom" style="width:1920px;height:1080px;transform:scale(1);transform-origin:0 0;" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.3"><div data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.3.$0"><img class="acc-shadow-el acc-image" aria-label="Pancasila dalam Diriku Presentasi.png" id="acc-6Nev7rJ3Zbp" tabindex="-1" data-represents="_player.6dtLCZdaDbp.5tsMdVppChz.6Nev7rJ3Zbp" style="left: -0.5px; top: 3.5px; width: 1921px; height: 1081px; visibility: visible; z-index: 0;" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.3.$0.1"></div><button class="acc-shadow-el acc-button" id="acc-6h02pspPibs" tabindex="0" data-represents="_player.6dtLCZdaDbp.5tsMdVppChz.6h02pspPibs" style="left: 415.5px; top: 667.5px; width: 1077px; height: 504px; visibility: visible; z-index: 1;" type="button" aria-label="Pancasila-removebg-preview (1).png" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.3.$1">Pancasila-removebg-preview (1).png</button></div><div class="acc-blocker" aria-hidden="true" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.4"></div><div class="slide-layer base-layer shown" style="pointer-events:none;z-index:0;width:1920px;height:1080px;" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406"><div class="slide-object slide-object-vectorshape shown       " style="z-index:1;width:1920px;height:1080px;opacity:1;transform-origin:960px 540px;transform:translate(0px, 4px) rotate(0deg) scale(1, 1);" data-model-id="6Nev7rJ3Zbp" data-acc-text="Pancasila dalam Diriku Presentasi.png" tabindex="-1" aria-hidden="true" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c407"><div class="slideobject-maskable" style="height:1080px;width:1920px;transform:translate(0px, 0px);" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c407.$slideobject13"><svg xmlns="http://www.w3.org/2000/svg" data-xmlns-xlink="http://www.w3.org/1999/xlink" version="1.1" height="1080" width="1920" focusable="false" viewBox="0 0 1920 1080" data-commandset-id="0" data-accepts="events" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c407.$slideobject13.$0"><g class="eventable" data-accepts="events" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c407.$slideobject13.$0.$0"><path d="M0,0L1920,0 1920,1080 0,1080z" id="uniqueDomId-15" fill="none" data-accepts="events" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c407.$slideobject13.$0.$0.$0"></path><image transform="scale(1, 1)" id="uniqueDomId-16" data-original-image="01" x="0" y="0" opacity="1" xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/6GWPppuLrqb.png" height="1080" width="1920" preserveAspectRatio="none" data-accepts="events" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c407.$slideobject13.$0.$0.$1"></image></g></svg></div></div><div class="slide-object slide-object-vectorshape shown cursor-hover      " style="z-index: 2; width: 1076px; height: 503px; opacity: 1; transform-origin: 538px 251.5px; transform: matrix(1, 0, 0, 1, 416, 668);" data-model-id="6h02pspPibs" data-acc-text="Pancasila-removebg-preview (1).png" tabindex="-1" aria-hidden="true" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c411"><div class="slideobject-maskable" style="height:503px;width:1076px;transform:translate(0px, 0px);" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c411.$slideobject17"><svg xmlns="http://www.w3.org/2000/svg" data-xmlns-xlink="http://www.w3.org/1999/xlink" version="1.1" height="503" width="1076" focusable="false" viewBox="0 0 1076 503" data-commandset-id="1" data-accepts="events" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c411.$slideobject17.$0"><g class="eventable" data-accepts="events" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c411.$slideobject17.$0.$0"><path d="M0,0L1076,0 1076,503 0,503z" id="uniqueDomId-19" fill="none" data-accepts="events" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c411.$slideobject17.$0.$0.$0"></path><image transform="scale(1.6156156063079834, 1.3413333892822266)" id="uniqueDomId-20" data-original-image="01" x="0" y="0" opacity="1" xlink:href="/C:/Users/NAZIHA/Downloads/MEDIA%20INTERAKTIF%20NEW%20-%20Storyline%20output/MEDIA%20INTERAKTIF%20NEW1%20-%20Storyline%20output/mobile/66rbLNMQ3Fh.png" height="375" width="666" preserveAspectRatio="none" data-accepts="events" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.1:$c411.$slideobject17.$0.$0.$1"></image></g></svg></div></div><div class="hidden" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.5:$c406.3"></div></div><div class="slide-top-container slide-top-container-main" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.6"></div><div class="slide-text-fix" data-reactid=".0.0.1.0:$_player=16dtLCZdaDbp=15tsMdVppChz.0.7"></div></div></div></div></div></div></main><div class="caption-container" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; z-index: 2; width: 1920px; height: 1080px; transform: translate(0px, 0px);"><div class="caption" style="font-size:100%;margin-bottom:10px;" data-reactid=".1"></div></div></div><button id="skipnav" aria-label="Back to top" data-tabindex="0" tabindex="0" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; cursor: pointer; width: 1px; height: 1px; transform: translate(-100px, -100px); display: block;">Back to top</button><section id="bottom-bar" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; height: 46px; display: block; width: 1930px; transform: translate(239px, 1144px); pointer-events: all;"><div id="playback-controls" aria-label="playback controls" class="cs-seekcontrol" tabindex="-1" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; width: 0px; height: 46px; transform: translate(0px, 0px); background: none; visibility: hidden; pointer-events: none;" data-tabindex="-1"><button id="play-pause" class="content-center cs-button" aria-pressed="true" aria-label="play/pause" data-tabindex="0" tabindex="0" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; z-index: 1; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; width: 30px; height: 30px; transform: translate(0px, 8px);"><svg id="icon-play" class="cs-icon play-icon" width="11" height="14" viewBox="0 0 11 14" focusable="false" data-ref="icon">
+    <use xlink:href="#play-icon" class="cs-icon-shadow" transform="translate(0, 1)"></use>
+    <path id="play-icon" transform="translate(3.5, 1)" d="M1.3 0.1l8.3 5.2c0.5 0.3 0.5 1 0 1.3l-8.3 5.2c-0.5 0.3-1.3 0-1.3-0.7L0 0.8C0 0.3 0.7-0.2 1.3 0.1z"></path>
+  </svg></button><div id="seek" tabindex="-1" class="progress-bar cs-seekcontrol" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; width: 0px; height: 30px; transform: translate(30px, 8px);" data-tabindex="-1">
+      <style data-ref="styleContainer" class="style-container">#seek:before {<br>      border: 1px solid rgb(177, 177, 177);<br>      background-image: linear-gradient(rgb(245, 245, 245) 0%, rgb(199, 199, 199) 100%);<br>      background-repeat: no-repeat !important;<br>      border-radius: 7px;<br>      height: 30px !important;<br>      width: calc(100% + 60px);<br>      left: -30px;<br>    }</style>
+
+      <div class="cs-seekbar-inner progress-bar-inner slide-lockable" data-ref="seekInner" style="top: 6px;">
+        <div data-ref="seek" class="cs-seek progress-bar-seek" style="height: 18px; position: absolute; top: 50%; transform: translate(0%, -50%);">
+          <input tabindex="0" type="range" aria-hidden="true" aria-label="slide progress" data-ref="progressBar" data-tabindex="0" max="9250" step="100" aria-valuetext="100%">
+          <div class="cs-fill progress-bar-fill" style="width: 100%;" data-ref="progressBarFill"></div>
+        </div>
+      </div>
+    </div><button id="reset" class="content-center cs-button" aria-label="replay" data-tabindex="0" tabindex="0" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; z-index: 1; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; width: 30px; height: 30px; transform: translate(30px, 8px);"><svg id="icon-replay" class="cs-icon" width="18" height="16" viewBox="0 0 18 16" focusable="false" data-ref="icon">
+    <use xlink:href="#replay-icon" class="cs-icon-shadow" transform="translate(0, 1.5)"></use>
+    <path id="replay-icon" transform="translate(-3, 1)" d="M9.2,15c4.1,0,7.4-3.1,7.7-7c0-0.2,0-0.4,0-0.5C17,3.3,13.5,0,9.2,0C5.7,0,2.6,2.8,1.8,6.1H0l2.6,2.9l3-2.9H3.7c0.6-2.5,2.8-4.3,5.5-4.3c3.3,0,5.9,2.5,5.9,5.7c0,0.2,0,0.4,0,0.5c-0.3,2.9-2.8,5.2-5.9,5.2c-2,0-3.7-0.9-4.8-2.5l-1.8,1.1C4,13.9,6.7,15,9.2,15z"></path>
+  </svg></button></div><div id="misc-controls" aria-label="misc controls" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; width: 71px; height: 46px; transform: translate(10px, 0px);"><div id="volume" class="btn cs-volume cs-button volume-panel" style="position: absolute; left: 0px; top: 8px; overflow: hidden; transform-origin: center center; z-index: 1000; width: 31px; height: 30px; transform: translate(0px, 0px); display: block;"><button data-ref="button" class="cs-button btn" aria-label="volume" aria-pressed="false" tabindex="0" data-tabindex="0"><svg class="cs-icon volume-icon" width="15" height="20" viewBox="0 0 15 20" focusable="false" data-ref="icon">
+    <use xlink:href="#player-volume" class="cs-icon-shadow" transform="translate(0, 1)"></use>
+    <g id="player-volume" transform="translate(-1, 4)">
+      <polygon points="4.3,10.7 0,10.7 0,4.3 4.3,4.3 8.6,0 8.6,15"></polygon>
+      <rect class="" x="10" y="5" width="1" height="6"></rect>
+      <rect class="" x="12" y="4" width="1" height="8"></rect>
+      <rect class="hidden" x="14" y="3" width="1" height="10"></rect>
+    </g>
+  </svg></button>
+      <div data-ref="sliderBar" class="slider-bar">
+        <input type="range" class="cs-volume" data-ref="volumeRange" aria-label="volume" min="0" max="10" step="1" value="undefined" tabindex="0" aria-orientation="vertical" data-tabindex="0">
+      </div></div><button id="captions" class="cs-button btn content-center" aria-label="Closed captions." aria-pressed="false" data-tabindex="0" tabindex="0" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; cursor: pointer; display: none; width: 40px; height: 30px; transform: translate(0px, 8px);"><svg class="cs-icon caption-icon" data-ref="icon" width="22px" height="18px" viewBox="0 0 22 18" focusable="false">
+    <g stroke="none" stroke-width="1" fill-rule="evenodd" transform="translate(0, 1)">
+      <path d="M14.8517422,14 L20.008845,14 C21.1103261,14 22,13.1019465 22,11.9941413 L22,2.00585866 C22,0.897060126 21.1085295,0 20.008845,0 L1.991155,0 C0.889673948,0 0,0.898053512 0,2.00585866 L0,11.9941413 C0,13.1029399 0.891470458,14 1.991155,14 L8.09084766,14 L11.4712949,17.3804472 L14.8517422,14 Z M3,4 L13,4 L13,6 L3,6 L3,4 Z M14,4 L19,4 L19,6 L14,6 L14,4 Z M19,8 L8,8 L8,10 L19,10 L19,8 Z M7,8 L3,8 L3,10 L7,10 L7,8 Z"></path>
+    </g>
+  </svg></button><div id="settings" class="btn cs-button cs-settings" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; width: 30px; height: 30px; transform: translate(41px, 8px);">
+        <button data-ref="settingsBtn" aria-expanded="false" class="cs-button" aria-label="settings" tabindex="0" data-tabindex="0">
+          
+    <svg class="cs-icon" data-ref="settings" width="16px" height="18px" viewBox="0 0 16 18" focusable="false">
+      <g transform="translate(0, 2)">
+        <path d="M8.94,0 C9.82,0 10.55,0.62 10.63,1.45 L10.73,2.36 C11.1,2.52 11.45,2.71 11.78,2.94 L12.66,2.56 C13.46,2.22 14.39,2.5 14.83,3.23 L15.77,4.77 C16.21,5.5 16,6.4 15.29,6.9 L14.51,7.42 C14.54,8.19 14.53,8.38 14.51,8.58 L15.29,9.11 C16,9.6 16.21,10.51 15.77,11.23 L14.83,12.77 C14.39,13.49 13.46,13.78 12.66,13.44 L11.78,13.06 C11.45,13.29 11.1,13.48 10.73,13.64 L10.63,14.55 C10.55,15.38 9.82,16 8.94,16 L7.06,16 C6.18,16 5.45,15.38 5.37,14.55 L5.27,13.64 C4.9,13.48 4.55,13.29 4.22,13.06 L3.34,13.44 C2.54,13.78 1.61,13.5 1.17,12.77 L0.23,11.23 C-0.21,10.51 0,9.6 0.71,9.11 L1.49,8.58 C1.46,7.81 1.47,7.62 1.49,7.42 L0.71,6.89 C0,6.40 -0.21,5.49 0.23,4.77 L1.17,3.23 C1.61,2.51 2.54,2.22 3.34,2.56 L4.22,2.94 C4.55,2.71 4.9,2.52 5.27,2.36 L5.37,1.45 C5.45,0.62 6.18,0 7.06,0 Z M7.96,4.53 C5.91,4.53 4.25,6.11 4.25,8.06 C4.25,10.01 5.91,11.59 7.96,11.59 C10.02,11.59 11.68,10.01 11.68,8.06 C11.68,6.11 10.02,4.53 7.96,4.53 Z"></path>
+      </g>
+    </svg>
+    
+        </button>
+        <div data-ref="settingsPanel" class="settings-panel cs-menu" style="background: rgb(243, 243, 243); border: 1px solid rgb(211, 211, 211); bottom: 39px; padding: 8px 18px; left: 312.2px;" tabindex="-1" data-tabindex="-1">
+          <div class="settings-content">
+            
+            <div class="switch toggle-off" data-ref="acctextSwitch" style="margin: 15px 0px;">
+              <label class="switch-label" id="acctext-label">
+                Accessible text
+              </label>
+              <button class="switch-toggle" id="acctext-switch" tabindex="0" role="switch" aria-checked="undefined" aria-labelledby="acctext-label" data-tabindex="0">
+                
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="16px" viewBox="0 0 24 16" focusable="false">
+        <defs>
+            <rect id="acctext-track" x="2" y="3.5" width="20" height="9" rx="4.5"></rect>
+            <filter x="-12.5%" y="-27.8%" width="125.0%" height="155.6%" filterUnits="objectBoundingBox" id="acctext-trackFilter">
+                <fegaussianblur stdDeviation="1.5" in="SourceAlpha" result="shadowBlurInner1"></fegaussianblur>
+                <feoffset dx="0" dy="1" in="shadowBlurInner1" result="shadowOffsetInner1"></feoffset>
+                <fecomposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></fecomposite>
+                <fecolormatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0" type="matrix" in="shadowInnerInner1"></fecolormatrix>
+            </filter>
+        </defs>
+        <g class="thumb-off" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+            <g>
+                <use fill="rgb(243, 243, 243)" fill-rule="evenodd" xlink:href="#acctext-track"></use>
+                <use fill="black" fill-opacity="1" filter="url(#acctext-trackFilter)" xlink:href="#acctext-track"></use>
+                <use stroke="rgb(53, 53, 53)" stroke-width="1" xlink:href="#acctext-track"></use>
+                <circle fill="rgb(184, 184, 184)" cx="7" cy="8" r="5"></circle>
+            </g>
+        </g>
+        <g class="thumb-on" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+            <g>
+                <use fill="rgb(243, 243, 243)" fill-rule="evenodd" xlink:href="#acctext-track"></use>
+                <use fill="black" fill-opacity="1" filter="url(#acctext-trackFilter)" xlink:href="#acctext-track"></use>
+                <use stroke="rgb(53, 53, 53)" stroke-width="1" xlink:href="#acctext-track"></use>
+                <circle fill="rgb(51, 204, 0)" stroke-width="0" cx="16" cy="8" r="6"></circle>
+            </g>
+        </g>        
+    </svg>
+    
+              </button>
+            </div>
+          
+            <div class="switch toggle-on" data-ref="shortcutsSwitch" style="margin: 15px 0px;">
+              <label class="switch-label" id="shortcuts-label">
+                Keyboard shortcuts
+              </label>
+              <button class="switch-toggle" id="shortcuts-switch" tabindex="0" role="switch" aria-checked="true" aria-labelledby="shortcuts-label" data-tabindex="0">
+                
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="16px" viewBox="0 0 24 16" focusable="false">
+        <defs>
+            <rect id="shortcuts-track" x="2" y="3.5" width="20" height="9" rx="4.5"></rect>
+            <filter x="-12.5%" y="-27.8%" width="125.0%" height="155.6%" filterUnits="objectBoundingBox" id="shortcuts-trackFilter">
+                <fegaussianblur stdDeviation="1.5" in="SourceAlpha" result="shadowBlurInner1"></fegaussianblur>
+                <feoffset dx="0" dy="1" in="shadowBlurInner1" result="shadowOffsetInner1"></feoffset>
+                <fecomposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></fecomposite>
+                <fecolormatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0" type="matrix" in="shadowInnerInner1"></fecolormatrix>
+            </filter>
+        </defs>
+        <g class="thumb-off" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+            <g>
+                <use fill="rgb(243, 243, 243)" fill-rule="evenodd" xlink:href="#shortcuts-track"></use>
+                <use fill="black" fill-opacity="1" filter="url(#shortcuts-trackFilter)" xlink:href="#shortcuts-track"></use>
+                <use stroke="rgb(53, 53, 53)" stroke-width="1" xlink:href="#shortcuts-track"></use>
+                <circle fill="rgb(184, 184, 184)" cx="7" cy="8" r="5"></circle>
+            </g>
+        </g>
+        <g class="thumb-on" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+            <g>
+                <use fill="rgb(243, 243, 243)" fill-rule="evenodd" xlink:href="#shortcuts-track"></use>
+                <use fill="black" fill-opacity="1" filter="url(#shortcuts-trackFilter)" xlink:href="#shortcuts-track"></use>
+                <use stroke="rgb(53, 53, 53)" stroke-width="1" xlink:href="#shortcuts-track"></use>
+                <circle fill="rgb(51, 204, 0)" stroke-width="0" cx="16" cy="8" r="6"></circle>
+            </g>
+        </g>        
+    </svg>
+    
+              </button>
+            </div>
+          
+          </div>
+        </div>
+        <div data-ref="downArrow" class="panel-down-arrow" style="bottom: 41px; left: 2px;">
+          
+      <svg class="panel-down-arrow" data-ref="arrow" width="22px" height="11px" viewBox="0 0 22 11" focusable="false">
+        <path d="M 0 0 L 11 11 22 0" fill="rgb(243, 243, 243)"></path>
+      </svg>
+    
+        </div>
+      </div></div><nav id="nav-controls" aria-label="slide navigation" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; width: 152px; height: 46px; transform: translate(1768px, 0px);"><button id="prev" class="cs-button btn cs-disabled" data-tabindex="0" tabindex="-1" aria-label="previous" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; cursor: pointer; width: 71px; height: 30px; transform: translate(0px, 8px); display: block;" aria-disabled="true"><div class="view-content" tabindex="-1" style="position: relative; text-align: center; top: 0px;" data-tabindex="-1"><svg class="cs-icon" width="8" height="11" viewBox="0 0 8 11" focusable="false" data-ref="icon">
+    <use xlink:href="#prev-icon" class="cs-icon-shadow" transform="translate(0, 1)"></use>
+    <polygon id="prev-icon" transform="translate(0, 1)" points="0,5 4,10 7,8.3 4,5 7,1.7 4.3,0"></polygon>
+  </svg>
+PREV</div></button><button id="next" class="cs-button btn" aria-label="next" data-tabindex="0" tabindex="0" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; cursor: pointer; width: 71px; height: 30px; transform: translate(81px, 8px); display: block;"><div class="view-content" tabindex="-1" style="position: relative; text-align: center; top: 0px;" data-tabindex="-1">NEXT
+<svg class="cs-icon" width="8" height="11" viewBox="0 0 8 11" focusable="false" data-ref="icon">
+    <use xlink:href="#next-icon" class="cs-icon-shadow" transform="translate(0, 1)"></use>
+    <polygon id="next-icon" transform="translate(0, 1)" points="2.7,0 0,1.7 3,5 0.3,8.3 3,10 7,5"></polygon>
+  </svg></div></button><button id="submit" class="cs-button btn" aria-label="submit" data-tabindex="0" tabindex="0" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; cursor: pointer; width: 71px; height: 30px; transform: translate(0px, 8px); display: none;"><div class="view-content" tabindex="-1" style="position: relative; text-align: center; top: 0px;" data-tabindex="-1">SUBMIT</div></button></nav></section><section id="sidebar" class="cs-left" aria-label="sidebar" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; z-index: 1; width: 240px; height: 1198px; transform: translate(0px, 0px); display: block;"><div id="tabs" role="tablist" tabindex="-1" aria-label="sidebar-tabs" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; width: 220px; height: 29px; transform: translate(9px, 9px);" data-tabindex="-1"><button id="outline-tab" class="tab cs-tabs cs-selected" role="tab" aria-selected="true" aria-label="Menu" aria-controls="outline-panel" data-tabindex="0" tabindex="0" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; border-top-left-radius: 6px; border-top-right-radius: 6px; cursor: pointer; width: 50px; height: 29px; transform: translate(0px, 0px); display: block;"><div class="view-content" tabindex="-1" style="position: relative; text-align: center; top: 0px;" data-tabindex="-1">Menu</div></button></div><div id="sidebar-panels" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; z-index: 1; width: 220px; height: 1149px; transform: translate(9px, 38px);"><div id="outline-panel" class="cs-menu cs-panel is-scrollable panel" aria-labelledby="outline-tab" role="tabpanel" tabindex="-1" style="position: absolute; left: 0px; top: 0px; transform-origin: center center; display: block; width: 220px; height: 1149px; transform: translate(0px, 0px); visibility: visible;" data-tabindex="-1"><div id="outline-search-content" class="outline-search " tabindex="-1" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; width: 220px; height: 1149px; transform: translate(0px, 0px);" data-tabindex="-1"><nav id="outline-content" class="is-scrollable cs-outline " tabindex="-1" style="position: absolute; left: 0px; top: 0px; overflow: auto; transform-origin: center center; width: 220px; height: 1149px; transform: translate(0px, 0px);" data-tabindex="-1"><ul tabindex="-1" aria-label="Menu" role="tree" data-tabindex="-1"><li tabindex="0" role="treeitem" aria-expanded="true" class="item-collapsible" data-tabindex="0">
+            <div id="outline-1-0" class="cs-listitem listitem no-wrap is-scene cs-viewed cs-selected" data-origpad="18.1" data-ref="_player.6dtLCZdaDbp" data-slide-title="Untitled Scene" data-is-scene="true" data-has-links="true" tabindex="-1" title="Untitled Scene" style="padding-left: 20px; margin-bottom: 1px;" data-tabindex="-1">
+               <svg style="left:calc(0.10000000000000142px);" class="cs-icon cs-icon-carrot carrot" width="20" height="20" viewBox="-8 -6 20 20" focusable="false">
+    <use xlink:href="#icon-carrot" class="cs-shadow" transform="translate(1, 0)"></use>
+    <polygon id="icon-carrot" points="1,1.5 5,5 1,8.5" transform="translate(0, 2)"></polygon>
+  </svg>
+                Untitled Scene
+            </div>
+          <ul tabindex="-1" aria-labelledby="outline-1-0" role="group" data-tabindex="-1"><li tabindex="-1" role="treeitem" data-tabindex="-1">
+            <div id="outline-2-0" class="cs-listitem listitem no-wrap cs-viewed" data-origpad="33.1" data-ref="_player.6dtLCZdaDbp.5tsMdVppChz" data-slide-title="Untitled Slide" tabindex="-1" title="Untitled Slide" style="padding-left: 33px; margin-bottom: 1px;" data-tabindex="-1">
+               
+                Untitled Slide
+            </div>
+          </li><li tabindex="-1" role="treeitem" data-tabindex="-1">
+            <div id="outline-2-1" class="cs-listitem listitem no-wrap " data-origpad="33.1" data-ref="_player.6dtLCZdaDbp.5hm3G08Ax9y" data-slide-title="Untitled Slide" tabindex="-1" title="Untitled Slide" style="padding-left: 33px; margin-bottom: 1px;" data-tabindex="-1">
+               
+                Untitled Slide
+            </div>
+          </li><li tabindex="-1" role="treeitem" data-tabindex="-1">
+            <div id="outline-2-2" class="cs-listitem listitem no-wrap " data-origpad="33.1" data-ref="_player.6dtLCZdaDbp.683EUp5kbFM" data-slide-title="Drag and Drop" tabindex="-1" title="Drag and Drop" style="padding-left: 33px; margin-bottom: 1px;" data-tabindex="-1">
+               
+                Drag and Drop
+            </div>
+          </li><li tabindex="-1" role="treeitem" data-tabindex="-1">
+            <div id="outline-2-3" class="cs-listitem listitem no-wrap " data-origpad="33.1" data-ref="_player.6dtLCZdaDbp.6lV9nkJrl3O" data-slide-title="Drag and Drop" tabindex="-1" title="Drag and Drop" style="padding-left: 33px; margin-bottom: 1px;" data-tabindex="-1">
+               
+                Drag and Drop
+            </div>
+          </li><li tabindex="-1" role="treeitem" data-tabindex="-1">
+            <div id="outline-2-4" class="cs-listitem listitem no-wrap " data-origpad="33.1" data-ref="_player.6dtLCZdaDbp.6FLC2qeLuSU" data-slide-title="Untitled Slide" tabindex="-1" title="Untitled Slide" style="padding-left: 33px; margin-bottom: 1px;" data-tabindex="-1">
+               
+                Untitled Slide
+            </div>
+          </li><li tabindex="-1" role="treeitem" data-tabindex="-1">
+            <div id="outline-2-5" class="cs-listitem listitem no-wrap " data-origpad="33.1" data-ref="_player.6dtLCZdaDbp.6qoPCHYkedb" data-slide-title="Untitled Slide" tabindex="-1" title="Untitled Slide" style="padding-left: 33px; margin-bottom: 1px;" data-tabindex="-1">
+               
+                Untitled Slide
+            </div>
+          </li><li tabindex="-1" role="treeitem" data-tabindex="-1">
+            <div id="outline-2-6" class="cs-listitem listitem no-wrap " data-origpad="33.1" data-ref="_player.6dtLCZdaDbp.6HyCI7i7Oab" data-slide-title="Untitled Slide" tabindex="-1" title="Untitled Slide" style="padding-left: 33px; margin-bottom: 1px;" data-tabindex="-1">
+               
+                Untitled Slide
+            </div>
+          </li></ul></li></ul></nav></div></div></div></section><section id="top-bar" aria-label="top bar" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; width: 1930px; height: 58px; transform: translate(240px, 0px);"><h1 class="presentation-title cs-title centered" tabindex="-1" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; width: 1904px; height: 42px; transform: translate(16px, 7px);" data-tabindex="-1"><div class="view-content" tabindex="-1" style="position: relative; text-align: center; top: 0px;" data-tabindex="-1">MEDIA INTERAKTIF NEW1</div></h1><div id="top-tabs" role="navigation" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; width: 1930px; height: 58px; transform: translate(0px, 0px);"><div id="links-left" tabindex="-1" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; z-index: 5; width: 965px; height: 58px; transform: translate(0px, 0px);" data-tabindex="-1"></div><div id="links-right" tabindex="-1" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; z-index: 5; width: 965px; height: 58px; transform: translate(965px, 0px);" data-tabindex="-1"><button id="resources-link" class="topmenu-item cs-topmenu-item cs-tabs top-tab panel-link" data-tabindex="0" tabindex="0" aria-controls="resourcesLinkPanel" aria-expanded="false" style="position: absolute; left: 0px; top: 0px; border: 1px solid rgba(0, 0, 0, 0); overflow: visible; transform-origin: center center; z-index: 2; cursor: pointer; width: 74px; height: 23px; transform: translate(892px, 26px); display: block;"><div class="view-content" tabindex="-1" style="position: relative; text-align: center; top: 8%;" data-tabindex="-1"><span class="cs-tab">Resources</span></div></button><div id="resources-panel" class="cs-topmenu-item topmenu-item active cs-menu cs-panel panel topmenu-panel-align-right" tabindex="-1" style="position: absolute; left: 0px; top: 0px; overflow: visible; transform-origin: center center; z-index: 1; border-color: rgb(211, 211, 211); display: none; width: 302px; height: 438px; transform: translate(664px, 49px);" data-tabindex="-1"><div id="resources-content" class="cs-resource  is-scrollable" tabindex="-1" aria-labelledby="resources-head" style="position: absolute; left: 0px; top: 0px; transform-origin: center center; width: 300px; height: 436px; transform: translate(0px, 0px);" data-tabindex="-1">
+      <h4 class="resources-title cs-heading panel-section-heading html-reset" tabindex="-1" id="resources-head" data-ref="head" data-tabindex="-1">
+        <p align="left"><font face="Open Sans" style="font-size: 11px;" size="11" color="#444444">Here are some useful links and documents:</font></p>
+      </h4>
+      <hr class="cs-separator">
+      <div class="resources-content panel-content" data-ref="content">
+        <ul>
+          
+        </ul>
+      </div></div></div></div></div></section></div><div class="start-overlay hidden" aria-modal="true" role="dialog" aria-label="MEDIA INTERAKTIF NEW1 Start Course" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; width: 2180px; height: 1198px; transform: translate(0px, 0px);"><button aria-label="Start" course="" data-ref="playIcon" tabindex="0" data-leavealone="0">
+        <div class="cs-button">
+          <svg viewBox="0 0 100 100" width="100" height="100">
+            <path d="M 81.94 50.00 L 31.03 20.61 L 31.03 79.39" fill="currentColor"></path>
+          </svg>
+        </div>
+      </button></div></div><div id="slide-loader-overlay" style="position: absolute; left: 0px; top: 0px; overflow: hidden; transform-origin: center center; width: 100px; height: 100px; transform: translate(0px, 0px); display: none;"><div class="slide-loader" data-ref="spinner"></div></div><div id="app-top" style="position: absolute; left: 62px; top: 0px;"><div id="app-top-overlay"></div><div id="app-top-container"></div><div id="app-focus-container" class="focus-container"></div></div></div>
+  <script>
+    (function() {
+
+      var classTypes = [ 'desktop', 'mobile', 'phone', 'tablet' ];
+
+      var addDeviceClasses = function(prefix, testObj) {
+        var curr, i;
+        for (i = 0; i < classTypes.length; i++) {
+          curr = classTypes[i];
+          if (testObj[curr]) {
+            document.body.classList.add(prefix + curr);
+          }
+        }
+      };
+
+      var params = window.globals.parseParams(),
+          isDevicePreview = params.devicepreview === '1',
+          isPhoneOverride = params.deviceType === 'phone' || (isDevicePreview && params.phone == '1'),
+          isTabletOverride = (params.deviceType === 'tablet' || isDevicePreview) && !isPhoneOverride,
+          isMobileOverride = isPhoneOverride || isTabletOverride;
+
+      var deviceView = {
+        desktop: !window.isMobile.any && !isMobileOverride,
+        mobile: window.isMobile.any || isMobileOverride,
+        phone: isPhoneOverride || (window.isMobile.phone && !isTabletOverride),
+        tablet: isTabletOverride || window.isMobile.tablet
+      };
+
+      window.globals.deviceView = deviceView;
+      window.isMobile.desktop = !window.isMobile.any;
+      window.isMobile.mobile = window.isMobile.any;
+
+      addDeviceClasses('view-', deviceView);
+
+    })();
+  </script>
+  
+  <script src="./MEDIA INTERAKTIF ziha_files/user.js" type="text/javascript"></script>
+  <div class="slide-loader" style="opacity: 0; display: none;"></div>
+
+  <script>
+    if (window.globals.deviceView.isMobile) { var doc = document, loader = doc.body.querySelector('.slide-loader'); [ 1, 2, 3 ].forEach(function(n) { var d = doc.createElement('div'); d.style.backgroundColor = window.globals.preloaderColor; d.classList.add('mobile-loader-dot'); d.classList.add('dot' + n); loader.appendChild(d); }); }
+  </script>
+
+  
+
+  <div class="mobile-chrome-warning"></div>
+
+  
+<style>
+  .warn-connection-dialog {
+    display: none;
+    background: transparent;
+    pointer-events: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+  }
+
+  .warn-connection-content {
+    border-radius: 4px;
+    background: white;
+    border: 1px solid #E7E7E7;
+    color: #333333;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    transition: all 150ms ease-out;
+    position: absolute;
+    white-space: nowrap;
+  }
+
+  .view-phone.is-landscape .warn-connection-content {
+    left: 23px;
+    bottom: 23px;
+  }
+
+  .view-tablet.is-landscape .warn-connection-content {
+    left: 50%;
+    top: 20px;
+    transform: translateX(-50%);
+  }
+
+  .is-portrait .warn-connection-content {
+    transform: translate(-50%, calc(-100% - 15px));
+  }
+
+  .warn-connection-content p {
+    display: inline-block;
+    margin: 0 8px 0 0;
+    line-height: 33px;
+    font-size: 11px;
+  }
+
+  .warn-connection-content svg {
+    position: relative;
+    vertical-align: middle;
+    margin: 0 2px 2px 8px;
+  }
+
+  .view-desktop .warn-connection-content {
+    left: 1.5em;
+    bottom: 1.5em;
+  }
+
+  .view-desktop .warn-connection-content p {
+    font-size: 1.1em;
+  }
+
+  .is-offline .warn-connection-dialog {
+    display: block;
+  }
+
+  .is-offline .cs-panel * {
+    pointer-events: none !important;
+  }
+
+  .is-offline .cs-panel {
+    pointer-events: all !important;
+  }
+
+  .is-offline #nav-controls * {
+    pointer-events: none !important;
+  }
+
+  .is-offline #nav-controls {
+    pointer-events: all !important;
+  }
+</style>
+
+<div class="warn-connection-dialog">
+  <div class="warn-connection-content">
+    <svg width="17" height="15" viewBox="0 0 17 15" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#8F0000" stroke="white" d="M16.07,12.98 L15.88,12.23 L9.51,1.21 C8.97,0.26,7.6,0.26,7.06,1.21 L0.69,12.23 C0.15,13.16,0.81,14.36,1.91,14.36 H14.65 C15.47,14.36,16.05,13.7,16.07,12.98 Z"></path>
+      <path fill="white" stroke="white" d="M8.58,5.5 C8.35,5.28,8.5,5.35,8.21,5.32 C8.09,5.35,7.97,5.49,7.96,5.67 C7.97,5.79,7.98,5.92,7.98,6.04 L7.98,6.04 C7.99,6.17,8,6.31,8.01,6.43 L8.01,6.44 C8.03,6.92,8.06,7.41,8.09,7.9 L8.09,7.9 C8.12,8.39,8.14,8.88,8.17,9.37 C8.17,9.39,8.18,9.42,8.2,9.44 C8.23,9.46,8.25,9.47,8.28,9.47 C8.31,9.47,8.34,9.46,8.35,9.44 C8.37,9.43,8.38,9.4,8.39,9.35 L8.39,9.34 C8.39,9.24,8.4,9.15,8.4,9.05 L8.4,9.05 C8.41,8.96,8.41,8.86,8.42,8.75 C8.43,8.44,8.45,8.12,8.47,7.81 L8.47,7.81 C8.49,7.49,8.51,7.18,8.53,6.87 C8.55,6.46,8.56,6.05,8.59,5.64 L8.6,5.62 C8.6,5.57,8.59,5.53,8.58,5.5 L8.21,5.32 Z"></path>
+      <circle fill="white" stroke="white" cx="8.3" cy="11.35" r="0.3"></circle>
+    </svg>
+    <p>You are offline. Trying to reconnect...</p>
+  </div>
+</div>
+
+<script>
+  (function() {
+    window.DS.connection = {
+      warningShown: false,
+      assets: {},
+      loadingAssetGroup: false,
+      retryDelay: 500
+    };
+
+    // @TODO this is POC code and can be cleaned up a bit more if we move forward
+    // with the feature
+
+
+
+    // The `window.globals.features` variable must be set in `webpack.dev.config` when testing locally - it is not enough
+    // to have it in the data - but it must be set there as well.
+    var useConnectionMessages = window.AbortController != null &&
+      window.location.protocol != 'file:' &&
+      window.globals.features.indexOf('ConnectionMessages') != -1;
+
+    window.DS.connection.useConnectionMessages = useConnectionMessages
+
+    var assetCount = 0;
+    var checkLoadedId;
+    var connectionSettings = window.globals.connectionSettings;
+
+    if (useConnectionMessages && connectionSettings != null) {
+      var contentEl = document.querySelector('.warn-connection-content');
+      var messageEl = contentEl.querySelector('p')
+
+      if (connectionSettings.useDarkTheme) {
+        contentEl.style.borderColor = '#BABBBA';
+        contentEl.style.backgroundColor = '#282828';
+        contentEl.style.color = '#FFFFFF';
+      }
+
+      if (connectionSettings.message != null) {
+        messageEl.textContent = window.decodeURIComponent(connectionSettings.message);
+      }
+    }
+
+    function checkAssetsReady() {
+      for (var i in DS.connection.assets) {
+        if (!DS.connection.assets[i].success) {
+          return false;
+        }
+      }
+      return true;
+    }
+
+    function stopAssetGroup() {
+      if (!useConnectionMessages) { return; }
+
+      assetCount = 0;
+
+      DS.connection.oldAssetGroup = DS.connection.assets;
+      DS.connection.assets = {};
+      DS.connection.loadingAssetGroup = false;
+      clearInterval(checkLoadedId);
+    }
+
+    function startAssetGroup() {
+      if (!useConnectionMessages) { return; }
+      var ticks = 0;
+      clearInterval(checkLoadedId);
+      checkLoadedId = setInterval(function() {
+        var loaded = 0;
+        if (assetCount === 0 && loaded === 0) {
+          clearInterval(checkLoadedId);
+          return;
+        }
+
+        for (var i in DS.connection.assets) {
+          if (DS.connection.assets[i].success) {
+            loaded++;
+          }
+        }
+
+        if (assetCount === loaded && checkAssetsReady()) {
+          for (var i in DS.connection.assets) {
+            if (DS.connection.assets[i].action) {
+              DS.connection.assets[i].action();
+            }
+          }
+          hideWarning();
+          stopAssetGroup();
+        }
+      }, 100)
+    }
+
+    function requiredAsset(url, action, retry, type) {
+      if (!useConnectionMessages) { return; }
+      if (DS.connection.assets[url]) { return; }
+
+      DS.connection.assets[url] = {
+        success: false, action: action, retry: retry, type: type
+      };
+      assetCount = Object.keys(DS.connection.assets).length;
+      if (!DS.connection.loadingAssetGroup) {
+        startAssetGroup();
+      }
+      DS.connection.loadingAssetGroup = true;
+    }
+
+    function assetLoaded(url) {
+      if (!useConnectionMessages) { return; }
+      if (DS.connection.assets[url]) {
+        DS.connection.assets[url].success = true;
+      }
+    }
+
+    function assetFailed(url) {
+      if (!useConnectionMessages) { return; }
+      if (!DS.connection.assets[url]) {
+        if (/\.js$/.test(url)) {
+          setTimeout(function() {
+            if (DS.connection.lastSlideLoaded != null) {
+              DS.connection.lastSlideLoaded();
+            }
+          }, DS.connection.retryDelay);
+        }
+        return;
+      }
+      if (!DS.connection.warningShown) { showWarning(); }
+      if (DS.connection.assets[url].retry) {
+        setTimeout(function() {
+          if (!DS.connection.assets[url].success) {
+            DS.connection.assets[url].retry()
+          }
+        }, DS.connection.retryDelay);
+      }
+    }
+
+    function hideWarning() {
+      document.body.classList.remove('is-offline');
+      DS.connection.warningShown = false;
+    }
+    DS.connection.hideWarning = hideWarning
+
+    function showWarning(btn) {
+      document.body.classList.add('is-offline')
+      DS.connection.warningShown = true;
+      updateWarningPosition();
+    }
+
+    function updateWarningPosition() {
+      if (!DS.connection.warningShown) {
+        return;
+      }
+
+      var isPortrait = document.body.classList.contains('is-portrait');
+      var warningEl = document.querySelector('.warn-connection-content');
+
+      if (isPortrait) {
+        var slide = document.querySelector('.primary-slide');
+        var slideRect = slide.getBoundingClientRect();
+
+        warningEl.style.top = `${slideRect.top}px`
+        warningEl.style.left = `${slideRect.left + slideRect.width / 2}px`
+      } else {
+        warningEl.style.top = null;
+        warningEl.style.left = null;
+      }
+
+      window.requestAnimationFrame(updateWarningPosition);
+    }
+
+    // these will all be noops if the feature flag isn't set in
+    // the data and `window.globals.features`
+    DS.connection.requiredAsset = requiredAsset;
+    DS.connection.assetLoaded = assetLoaded;
+    DS.connection.assetFailed = assetFailed;
+    DS.connection.stopAssetGroup = stopAssetGroup;
+    DS.connection.startAssetGroup = startAssetGroup;
+  })();
+</script>
+
+
+  <script>
+    
+    if (window.autoSpider && window.vInterfaceObject) {
+      document.querySelector('.mobile-load-title-overlay').style.display = 'none';
+    }
+  </script>
+
+  
+
+  <link rel="stylesheet" href="./MEDIA INTERAKTIF ziha_files/output.min.css" data-noprefix="">
+
+<script src="./MEDIA INTERAKTIF ziha_files/bootstrapper.min.js"></script><div id="focusBoxes"><div class="tab-focus-box" style="left: 71px; top: 9px; width: 50px; height: 29px;"></div></div>
+
+<style id="separator-style">
+    .top-tab:before {
+      box-shadow: 0px 0px 0px 1px rgb(211, 211, 211),
+        1px 0px 0px 1px rgb(247, 247, 247);
+    }
+  </style><style>
+      .cs-pxabnsnfns00001100101.cs-base {
+        border-width: 1px !important;
+      }
+
+      #frame {
+        border-radius: 10px;
+      }
+
+      .btn {
+        border-radius: 7px;
+      }
+
+      #nav-controls .btn svg,
+      #light-box-bottom .btn svg {
+        width: 8px;
+        height: 11px;
+      }
+
+      #reset svg {
+        width: 18px;
+        height: 16px;
+      }
+
+      .search-heading {
+        padding: 10px;
+        margin: 0;
+        padding-bottom: 12px;
+      }
+
+      #outline-search {
+        padding: 10px
+      }
+
+      .search input[type="search"] {
+        height: 28px;
+        width: calc(100% - 25px);
+        border-top-left-radius: 4px;
+        border-bottom-left-radius: 4px;
+      }
+
+      #outline-search button {
+        width: 25px;
+        height: 28px;
+        border-top-right-radius: 4px;
+        border-bottom-right-radius: 4px;
+      }
+
+      .icon-search {
+        width: 14px;
+        height: 14px;
+      }
+
+      #outline-content > ul {
+        padding: 1px 3px 2px;
+      }
+
+      #outline-content svg {
+        width: 20px;
+        height: 20px;
+      }
+
+      .note-content, .note-title, #transcript-content hr,
+      .resources-content, .resources-title, #resources-content hr,
+      #search-results-content hr {
+        margin-left: 10px;
+        margin-right: 10px;
+      }
+
+      .resources-title, .note-title {
+        margin-top: 10px;
+        margin-bottom: 10px;
+      }
+
+      hr {
+        border-width: 1px;
+        width: calc(100% - 20px);
+      }
+
+      #transcript-content hr {
+        top: 2px;
+      }
+
+      .glossary-title {
+        padding: 10px;
+      }
+
+      .term button {
+        padding-top: 7px;
+        padding-right: 10px;
+        padding-bottom: 7px;
+        padding-left: 10px;
+      }
+
+      #captions {
+        border-radius: 7px;
+      }
+
+      #captions svg {
+        width: 22px;
+        height: 18px;
+      }
+
+      #light-box-close svg {
+        width: 10px;
+        height: 10px;
+      }
+
+      .message-window {
+        border-width: 1px;
+      }
+
+      .message-window-header {
+        padding-right: 10px;
+        padding-left: 10px;
+      }
+
+      .message-window-header hr {
+        right: 10px;
+        left: 10px;
+      }
+
+      .message-window-header hr + hr {
+        bottom: 1px;
+      }
+
+      .volume-panel {
+        border-radius: 7px
+      }
+
+      .volume-panel .btn {
+        height: 30px;
+      }
+
+      .volume-panel .slider-bar {
+        transform: scale(1);
+      }
+
+      /* search results */
+      .icon-gear {
+        width: 14px;
+        height: 14px;
+      }
+
+      .search-results li div {
+        padding-left: 20px;
+      }
+
+      .search-results {
+        padding: 1px 3px;
+      }
+
+      .search-filter {
+        top: 7px;
+        right: 5px;
+      }
+
+      .search-options input[type="checkbox"] {
+        transform: scale(1);
+      }
+
+      .search-options p {
+        margin-left: 10px;
+        margin-right: 10px;
+      }
+
+      .search-options label {
+        margin-left: 10px;
+        margin-right: 10px;
+      }
+
+      .search-content {
+        height: calc(100% - 40px);
+      }
+
+      .search-clear {
+        padding: 0 8px;
+      }
+
+      .search-clear svg {
+        height: 14px;
+        width: 13px;
+      }
+
+      .search-options {
+        height: 80px;
+      }
+
+      #light-box-bottom button {
+        height: 28px !important;
+      }
+
+    </style></body></html>
